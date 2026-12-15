@@ -1,0 +1,15 @@
+day_num,day_name,member_casual,rides,avg_min
+1,Sunday,casual,270800,19.9
+1,Sunday,member,299144,12.9
+2,Monday,casual,187871,17
+2,Monday,member,391873,11.2
+3,Tuesday,casual,196639,15.4
+3,Tuesday,member,451205,11.3
+4,Wednesday,casual,189612,14.7
+4,Wednesday,member,423441,11.1
+5,Thursday,casual,198348,15.5
+5,Thursday,member,406866,11.3
+6,Friday,casual,253248,17.2
+6,Friday,member,388790,11.6
+7,Saturday,casual,356148,19.8
+7,Saturday,member,361164,13
