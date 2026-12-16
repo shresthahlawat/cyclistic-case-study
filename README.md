@@ -14,7 +14,7 @@ Cyclistic's marketing director, Lily Moreno, wants to grow annual memberships. T
 
 ## Executive summary
 
-Members take 62.2% of rides and casual riders 37.8%, so casual riders are a large group worth converting. Casual riders ride longer (median 11 minutes against 8) and ride mostly at weekends. Members ride on weekdays, with a sharp 8 am commute peak that casual riders lack. Casual riding also drops off faster as autumn arrives: from July to November, casual rides fell 64% and member rides 37%. I recommend a weekend-focused membership offer, marketing timed to weekends and late afternoons, and a conversion push early in the season.
+Members take 62.2% of rides and casual riders 37.8%, so casual riders are a large group worth converting. Casual riders ride longer (median 11 minutes against 8) and lean towards weekends (38% of their rides, against 24% for members). Members ride on weekdays, with a sharp 8 am commute peak that casual riders lack. Casual riding also drops off faster as autumn arrives: from July to November, casual rides fell 64% and member rides 37%. I recommend a weekend-focused membership offer, marketing timed to weekends, and a conversion push early in the season.
 
 ## Data
 
@@ -52,11 +52,11 @@ Other notes:
 
 ## Key findings
 
-**1. Casual riders ride at weekends; members ride on weekdays.** Saturday and Sunday make up about 38% of casual rides but 24% of member rides. On Saturday casual riders nearly match members (356,148 rides against about 361,000), but Monday to Thursday members ride 2.0 to 2.3 times as often.
+**1. Casual riders lean towards weekends; members lean towards weekdays.** Saturday and Sunday make up about 38% of casual rides but 24% of member rides. On Saturday casual riders nearly match members (356,148 rides against about 361,000), but Monday to Thursday members ride 2.0 to 2.3 times as often.
 
 **2. Casual rides are longer.** The median casual ride is 11 minutes against 8 for members (averages: 17.5 against 11.7). Casual rides are longest at weekends, at about 20 minutes. I use the median as the typical ride because a few very long rides pull both averages up.
 
-**3. Members have a morning commute peak; casual riders do not.** Members peak sharply at 8 am (about 190K rides against about 60K for casual riders). Both groups peak at 5 pm (members 287,894, casual 151,561).
+**3. Members have a morning commute peak; casual riders do not.** Members peak sharply at 8 am (193,165 rides against 58,313 for casual riders). Both groups peak at 5 pm (members 287,894, casual 151,561).
 
 **4. Casual riding falls faster into autumn.** From July to November casual rides fell 64% (345,551 to 124,205) and member rides fell 37% (500,460 to 314,896). Casual riders' share of all rides dropped from 40.8% to 28.3%.
 
@@ -67,8 +67,8 @@ Other notes:
 **1. Offer a weekend-focused membership.**
 Casual riders nearly match members at weekends but are far behind on weekdays. Test a weekend-only or discounted-weekend tier. It fits how casual riders already ride, so it is a smaller step than a full annual membership. *Measure:* sign-ups for the tier and later upgrades to a full membership.
 
-**2. Time the marketing for weekends and the late afternoon.**
-Casual riders peak on Saturday and Sunday and from 4 to 7 pm, and they take longer rides. Run promotions at busy docks and in the app then, and highlight the savings on longer rides. *Measure:* sign-up rate against the same days before the campaign.
+**2. Time the marketing for weekends, and for the evening peak that casual riders share with members.**
+Casual riders ride most on Saturday and Sunday, and their longer rides (median 11 minutes against 8) suggest leisure use. Run promotions in the app and at busy docks on weekends. On weekdays, the 4 to 7 pm peak is shared with members, so a message there can reach casual riders who already ride at commute time. Measure: sign-up rate against the same days before the campaign.
 
 **3. Start the campaign early in the season.**
 Casual volume falls faster than member volume as the weather cools. Run the main conversion push in summer, when the most casual riders are active. *Measure:* monthly conversions, compared year over year.
@@ -85,6 +85,8 @@ Casual volume falls faster than member volume as the weather cools. Run the main
 ```
 cyclistic-case-study/
 ├── README.md
+├── scripts/
+│   └── 00_load_to_bigquery.py   # Colab script: downloads the 6 monthly files and loads them into BigQuery
 ├── sql/
 │   ├── 01_merge_and_check.sql
 │   ├── 02_clean.sql
